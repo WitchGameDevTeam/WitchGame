@@ -1,0 +1,21 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# RPG Maker save output
+save/
+*.rpgsave
+*.rmmzsave
+
+# Logs/temp
+*.log
+logs/
+tmp/
+temp/
+
+# Node/build artifacts (if tooling is added)
+node_modules/
+dist/
+build/
